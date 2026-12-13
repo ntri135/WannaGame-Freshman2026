@@ -7,6 +7,9 @@ Có thể thấy rằng các tệp trong thư mục 'Importance' đã bị mã h
 
 Từ đó, ta có thể kết luận rằng người dùng đã bị nhiễm mã độc mã hóa dữ liệu.
 Kiểm tra thư mục Desktop, ta thấy một tệp có vẻ là hồ sơ, với CV đính kèm ở cuối.
+
+![](./assets/1.png)
+
 Đọc tệp đó ta tìm được mật khẩu để giải nén file ZIP và Content-Transfer-Encoding: base64
 
 *PASSWORD for ZIP file: cbdbcdasiuwehuiewhfiuhecd*
