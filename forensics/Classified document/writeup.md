@@ -1,18 +1,18 @@
-Ta được cung cấp một file nén chứa memory dump, nên ta dùng volatility để phân tích.
+Ta được cho một file chứa memory dump, nên ta dùng volatility để phân tích.
 
 Đầu tiên, dùng plugin windows.info để lấy thông tin của máy:
 
-$ vol.py -f memory.dmp windows.info
+`$ vol.py -f memory.dmp windows.info`
 
 ![](./assets/20261213135643.png)
 
-Ta biết đây là máy tính Windows.
+Ta biết đây là máy Windows.
 
-Theo đề bài, nghi phạm đã nén các tệp thành một file archive. Vì vậy, ta có thể dùng plugin windows.filescan rồi tìm các file archive, chẳng hạn như file đuôi '.rar'.
+Theo đề bài, người này đã nén các tệp thành một file. Vì vậy, ta có thể dùng plugin windows.filescan rồi tìm các file nén, như file đuôi '.rar'.
 
 ![](./assets/20261213145147.png)
 
-Ta tìm thấy một file đáng ngờ và có thể trích xuất nó bằng plugin windows.dumpfiles.
+Ta tìm thấy một file đáng ngờ là `DontOpenItPls.rar` và có thể trích xuất nó bằng plugin windows.dumpfiles.
 
 ![](./assets/20261213150128.png)
 
@@ -36,4 +36,6 @@ Ta trích xuất các file trong thư mục đó rồi mở file bằng sqlitebr
 ![](./assets/20261213151722.png)
 ![](./assets/20261213152304.png)
 
-Ta tìm được mật khẩu. Dùng mật khẩu đó để giải nén file, ta thu được flag.
+Ta tìm được mật khẩu. Dùng mật khẩu đó để giải nén file, ta có được flag.
+
+Flag: **W1{1_l0v3_M3m0ry_f0r3ns1c!!}**
