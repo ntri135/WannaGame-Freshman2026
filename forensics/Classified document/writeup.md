@@ -16,7 +16,7 @@ Ta tìm thấy một file đáng ngờ là `DontOpenItPls.rar` và có thể tr�
 
 ![](./assets/20261213150128.png)
 
-File đó có bằng mật khẩu nên ta cần tìm mật khẩu.
+File đó có mật khẩu nên ta cần tìm mật khẩu.
 
 Kiểm tra phần comment của file, ta thấy một gợi ý:
 
