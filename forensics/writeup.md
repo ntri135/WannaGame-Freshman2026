@@ -172,7 +172,7 @@ nghĩa là script tạo 1 blob gồm f_bytes + KEY + marker và thêm nó vào k
 đề cho 1 file python dump nên khi người dùng chạy script này thì sinh ra file dump đó
 để tìm KEY, nhận thấy rằng blob mà script viết vào khối dữ liệu sẽ gồm tên file + một số byte 00 và KEY và marker
 
-mà marker là =='\xAA\xBB\xCC\xDD\xEE\xFF\x11\x22'==
+mà marker là `'\xAA\xBB\xCC\xDD\xEE\xFF\x11\x22'`
 
 ta sẽ tìm marker trong file dump
 
