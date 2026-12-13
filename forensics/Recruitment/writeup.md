@@ -221,4 +221,4 @@ print(o.decode("utf-8"))
 
   
 
-Flag: W1{Th1s_1S_4_R3w4rd_4_rev0v3r1ng!@#$%!%@$%!^!&}
+Flag: **W1{Th1s_1S_4_R3w4rd_4_rev0v3r1ng!@#$%!%@$%!^!&}**
