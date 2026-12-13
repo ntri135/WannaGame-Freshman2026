@@ -1,7 +1,7 @@
 
 1:What was the source IP address of the successful SSH login?
 
-tìm các kết nối trong file
+tìm các kết nối sucess trong file
 
 thấy kết nối thành công từ ip : `10.81.3.1`
 
