@@ -1,7 +1,7 @@
 ## Recruitment
 Chúng ta có một file zip chứa file python dump và các tệp của người dùng.
 
-![](forensics/assets/20261213184633.png)
+![](/assets/20261213184633.png)
 
 Có thể thấy rằng các tệp trong thư mục 'Importance' đã bị mã hóa với đuôi là '.enc,' cùng với một tệp ghi chú.
 
