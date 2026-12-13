@@ -1,9 +1,9 @@
 ## Recruitment
 Chúng ta có một file zip chứa file python dump và các tệp của người dùng.
+Có thể thấy rằng các tệp trong thư mục 'Importance' đã bị mã hóa với đuôi là '.enc,' cùng với một file note.txt.
 
 ![](./assets/20261213184633.png)
 
-Có thể thấy rằng các tệp trong thư mục 'Importance' đã bị mã hóa với đuôi là '.enc,' cùng với một file note.txt.
 
 Từ đó, ta có thể kết luận rằng người dùng đã bị nhiễm mã độc mã hóa dữ liệu.
 Kiểm tra thư mục Desktop, ta thấy một tệp có vẻ là hồ sơ, với CV đính kèm ở cuối.
