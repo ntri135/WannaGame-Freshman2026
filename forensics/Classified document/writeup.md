@@ -1,3 +1,5 @@
+## Classified document
+
 Ta được cho một file chứa memory dump, nên ta dùng volatility để phân tích.
 
 Đầu tiên, dùng plugin windows.info để lấy thông tin của máy:
