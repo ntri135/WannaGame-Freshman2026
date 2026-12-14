@@ -14,9 +14,9 @@ Kiểm tra thư mục Desktop, ta thấy một tệp có vẻ là hồ sơ đư�
 
 
 
-Đọc tệp đó ta tìm được mật khẩu để giải nén file ZIP và Content-Transfer-Encoding: base64
+Đọc tệp đó ta tìm được mật khẩu để giải nén file ZIP và `Content-Transfer-Encoding: base64`
 
-*PASSWORD for ZIP file: cbdbcdasiuwehuiewhfiuhecd*
+`*PASSWORD for ZIP file: cbdbcdasiuwehuiewhfiuhecd*`
 
 Vì vậy ta chép dữ liệu vào một tệp, giải mã base64 rồi giải nén file ZIP
 
@@ -38,12 +38,14 @@ Từ đây ta tìm kiếm trên google về 'downloader.heur2/w97m'
 
 
 
-Đây là một loại mã độc trong macro của file DOC. Tìm hiểu thêm trên google, ta có thể dùng oletools toolkit để phân tích các loại file này.
+Đây là một loại mã độc trong macro của file DOC. Tìm hiểu thêm trên google, ta có thể dùng `oletools` toolkit để phân tích các loại file này.
 
 ![](./assets/20261213192913.png)
 
-  
-Lệnh này lấy code từ 'https://gist.githubusercontent.com/erin2483921/2236f261401a73a2439f3686e4fb6687/raw'
+
+Sử dụng lệnh `$ olevba CV.doc` thì ta thấy một đoạn code
+
+Mã độc này lấy code từ 'https://gist.githubusercontent.com/erin2483921/2236f261401a73a2439f3686e4fb6687/raw'
 
 ![](./assets/20261213193255.png)
 
@@ -185,7 +187,7 @@ c_off+=e_size
 ```
 
   
-nghĩa là script lưu toàn bộ blob gồm f_bytes + KEY + marke vào vùng nhớ cấp phát bằng VirtualAlloc, và phần này sẽ nằm bên trong file python.exe.dump.
+nghĩa là script lưu toàn bộ blob gồm f_bytes + KEY + marker vào vùng nhớ cấp phát bằng VirtualAlloc, và phần này sẽ nằm bên trong file python.exe.dump.
 để tìm KEY, nhận thấy rằng blob mà script viết vào khối dữ liệu sẽ gồm tên file + một số byte 00 và KEY và marker
 
 mà marker là `'\xAA\xBB\xCC\xDD\xEE\xFF\x11\x22'`
@@ -194,7 +196,7 @@ ta sẽ tìm marker trong file dump
 
 ![](./assets/20261213212110.png)
 
-Vì KEY length là 32 nên KEY cho mỗi file sẽ là 32 bytes trước chuỗi 'AA BB CC DD EE FF 11 22'
+Vì KEY length là 32 nên KEY cho mỗi file sẽ là 32 bytes trước chuỗi marker 'AA BB CC DD EE FF 11 22'
 
 => KEY của flag.txt:
 
