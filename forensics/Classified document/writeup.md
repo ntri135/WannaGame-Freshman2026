@@ -32,7 +32,9 @@ You need "DB Browser for SQLite" to solve this challenge.
 Khi dùng windows.pslist để xem các tiến trình, ta thấy có nhiều tiến trình msedge.exe, nên có thể người này dùng Edge Browser.
 
 Tìm kiếm trên google, ta biết SQLite database của Edge nằm ở:
+
 `C:\Users\{user}\AppData\Local\Microsoft\Edge\User Data\Default\History`
+
 Ta trích xuất các file trong thư mục đó rồi mở file bằng sqlitebrowser.
 
 ![](./assets/20261213151722.png)
