@@ -1,6 +1,7 @@
 ## Suspicious transfer
 
 Đề bài cho một file pcap
+
 Kiểm tra bằng wireshark ta thấy protocol HTTP GET một file tên Secret.png.
 
 Trích xuất file đó ra và mở file thì ta thấy file bị lỗi không mở được
