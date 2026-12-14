@@ -24,6 +24,8 @@ Vì vậy ta chép dữ liệu vào một tệp, giải mã base64 rồi giải 
 
 
 
+Ở đây ta thấy một file được gửi đi đó là CV.doc
+
 Có vẻ người dùng đã bị nhiễm mã độc sau khi nhấn “Enable Content” trong file CV.doc.
 
 Ta dùng VirusTotal để xác định loại mã độc trong file đó:
